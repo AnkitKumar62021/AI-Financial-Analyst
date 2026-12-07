@@ -1,0 +1,31 @@
+# Python cache & build
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Virtual environment & package managers
+.venv/
+env/
+venv/
+.python-version
+uv.lock
+
+# Environment variables & secrets
+.env
+
+# Sandbox temporary runtime files
+data.json
+chart.png
+script.py
+
+# Test / Scratch files
+test.ipynb
+scratch/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
